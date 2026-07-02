@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+     <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+     
+        .contenedor{
+            width: 1024px;
+            height: 768px;
+            border: 2px solid black;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 680px 344px;
+            grid-template-rows: 90px 50px 568px 60px;
+            
+        }
+        .box{
+            display: flex;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: black;
+            border: 1px solid black;
+
+        }
+        .header{
+            grid-column: span 2;
+            background-color: royalblue;
+             font-size: 40px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+        line-height: 80px;
+        
+        }
+         .nav{
+            grid-column: span 2;
+            background-color: darkblue;
+         }
+         .section{
+            background-color: white;
+         }
+         .aside{
+            background-color: lightblue;
+         }
+          .footer{
+            grid-column: span 2;
+            background-color: royalblue;
+}
+    nav ul{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        font-size: 17px;
+    }
+
+    nav li{
+        float: left;
+        }
+       nav a {
+            display: block;
+            background-color: royalblue;
+            text-decoration: none;
+            text-align: center;
+            margin: 8px;
+            color: beige;
+            width: 120px;
+            height: 35px;
+            line-height: 40px;
+            border-radius: 5px;
+     
+     }
+    nav a:hover{
+        background-color: black;
+    }
+     .titulo1{
+        font-size: 25px;
+        color: blue;
+    }
+    .texto1{
+        font-size: 15px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    span ul{
+        list-style: ;
+        margin: 12px;
+        padding: 0;
+    }
+    span li{
+        float: center;
+        }
+        
+      .texto2{
+        font-size: 15px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .titulo3{
+        font-size: 20px;
+        color: black;
+    }
+    .texto3{
+        font-size: 15px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+.titulo4{
+        font-size: 20px;
+        color: black;
+    }
+    .texto4{
+        font-size: 15px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .titulo5{
+        font-size: 20px;
+        color: black;
+    }
+    .texto5{
+        font-size: 15px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+       .titulo6{
+        font-size: 20px;
+        color: black;
+    }
+    .texto6{
+        font-size: 15px;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+      </style>
+</head>
+<body>
+    <div class="contenedor">
+       <div class="box header"> Veterinaria Huellitas Felices</div>
+
+       <div class="box nav"> 
+        <nav>
+          <ul>
+             <li> <a href="#"> Inicio </a> </li>
+             <li> <a href="#"> Servicios </a> </li>
+             <li> <a href="#"> Galería </a> </li>
+             <li> <a href="#"> Contacto </a> </li>
+          </ul>  
+        </nav>
+    </div>
+       <div class="box section"> 
+        <section>
+            <br>
+           <span class="titulo1"> Bienvenidos </span><p></p>
+            <span class="texto1"> En veterinaria Huellitas Felices nos dedicamos al cuidado y bienestar de las mascotas. <br>
+         <br>
+            Nuestro equipo de médicos veterinarios ofrecen atención profesional para perros, gatos y <br>
+            otras especies domésticas<br>
+<br>
+            Contamos con instalaciones cómodas y equipadas para brindar un servicio seguro y de.  <br>
+        calidad</span>
+<br>
+<br>
+        <span class="titulo2"> Servicios </span><p></p>
+        <span class="texto2"> 
+             <ul>
+             <li> Consulta médica general </li>
+             <li> Vacunación y desparasitación</li>
+             <li> Estética canina y felina  </li>
+             <li> Cirugías menores </li>
+             <li> Venta de alimento y accesorios </li>
+             <li> Atención preventiva para mascotas </li>
+          </ul>
+        </span>
+
+        </section>
+        </div>
+       <div class="box aside"> 
+         <aside>
+        <br>
+           <span class="titulo3"> Horario</span><p></p>
+<span class="texto3"> Lunes a Viernes<br>
+         8:00 AM - 6:00 PM</span>
+<br>
+<br>
+          <span class="titulo4"> Promoción </span><p></p>
+<span class="texto4"> 20% de descuento en vacunación <br>
+    durante este mes. </span>
+
+    <br>
+<br>
+          <span class="titulo5"> Télefono </span><p></p>
+<span class="texto5"> 999-123-4567 </span>
+
+<br>
+<br>
+          <span class="titulo6"> Dirección </span><p></p>
+<span class="texto6"> Calle 50 #123 <br>
+    Mérida, Yucatán. </span>
+</aside>
+       </div>
+       <div class="box footer"> 
+       <footer> <font size="3"> © 2026 Veterinaria Huellitas Felices | Todos los derechos reservados </font> </footer>
+        </div>
+       
+       
+</div>
+</body>
+</html>
